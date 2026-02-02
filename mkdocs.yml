@@ -1,0 +1,25 @@
+site_name: Software Lab Portal
+site_description: Documentation for the Django-based jobs, courses, and quizzes platform
+site_url: http://localhost/
+
+nav:
+  - Home: index.md
+  - Features: features.md
+  - API: api.md
+  - Setup: setup.md
+
+theme:
+  name: material
+
+plugins:
+  - search
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - admonition
+  - codehilite
+  - footnotes
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed
